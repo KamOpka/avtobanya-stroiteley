@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Автобаня на Строителей, 28 — Автомойка, химчистка и полировка в Смоленске</title>
+  <meta name="description" content="Автомойка и детейлинг «Автобаня» (филиал на Строителей, 28) в Смоленске. Двух- и трёхфазная мойка кузова, глубокая химчистка салона, полировка кузова и фар, защитные покрытия воск, кварц и антидождь. Работаем ежедневно с 09:00 до 21:00.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Mercury Navigation -->
+  <header class="site-nav" id="siteNav">
+    <a href="#top" class="nav-brand" aria-label="Автобаня на Строителей — На главную">
+      <svg class="nav-mark" width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+        <path d="M14 3.5C14 3.5 6.5 11.4 6.5 16.5C6.5 20.642 9.858 24 14 24C18.142 24 21.5 20.642 21.5 16.5C21.5 11.4 14 3.5 14 3.5Z" stroke="currentColor" stroke-width="1.5" opacity="0.92"/>
+        <path d="M10.5 17C10.5 18.933 12.067 20.5 14 20.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="14" cy="14.5" r="2" fill="currentColor" opacity="0.85"/>
+      </svg>
+      <span>АВТОБАНЯ</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Основная навигация">
+      <a href="#services" class="nav-link">Услуги</a>
+      <a href="#detailing" class="nav-link">Детейлинг</a>
+      <a href="#pricing" class="nav-link">Цены</a>
+      <a href="#faq" class="nav-link">Вопросы</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="tel:+79107853367" class="nav-phone">+7 (910) 785-33-67</a>
+      <button type="button" class="btn btn--primary" data-open-booking>Записаться на мойку</button>
+      <button type="button" class="nav-burger" id="navBurger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu-list" aria-label="Мобильное меню">
+      <a href="#services" class="mobile-menu-link">Услуги</a>
+      <a href="#detailing" class="mobile-menu-link">Детейлинг</a>
+      <a href="#pricing" class="mobile-menu-link">Цены</a>
+      <a href="#faq" class="mobile-menu-link">Вопросы</a>
+    </nav>
+    <div class="mobile-menu-meta">
+      <span>Смоленск, пр-т Строителей, 28 · 09:00–21:00</span>
+      <a href="tel:+79107853367">+7 (910) 785-33-67</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Section 1: Atmospheric Opening (Dark #171721) -->
+    <section class="hero" data-nav-theme="dark" aria-label="Главный экран">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="assets/hero.jpg" alt="Чистый автомобиль в боксе автомойки Автобаня на проспекте Строителей, 28 в Смоленске" class="hero-img" fetchpriority="high">
+        <div class="hero-veil"></div>
+      </div>
+
+      <div class="narrative hero-content">
+        <div class="centered-copy">
+          <h1 class="t-display split-heading">Чистый кузов и салон без компромиссов</h1>
+          <p class="t-lead hero-lead">Двух- и трёхфазная автомойка, глубокая химчистка салона, полировка и защитные покрытия на проспекте Строителей, 28.</p>
+
+          <div class="hero-actions">
+            <form class="hero-capsule" id="heroQuickForm">
+              <label for="heroQuickInput" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;">Желаемая услуга автомойки или детейлинга</label>
+              <input type="text" id="heroQuickInput" class="hero-capsule-input" placeholder="Услуга: мойка, химчистка, полировка…">
+              <button type="submit" class="btn btn--primary">Записаться на мойку</button>
+            </form>
+            <a href="#pricing" class="btn btn--glass">Выбрать услугу</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-foot">
+        <div class="hero-disclosure">
+          <span><strong>пр-т Строителей, 28</strong> · Смоленск</span>
+          <span>Ежедневно <strong>09:00–21:00</strong></span>
+          <span>Рейтинг <strong>5.0</strong> на Яндекс Картах · филиал «Автобаня»</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Immersive Tabbed Service Explorer (Dark #171721) -->
+    <section class="section-dark" id="services" data-nav-theme="dark">
+      <div class="narrative">
+        <div class="showcase-split">
+          <div class="reveal">
+            <h2 class="t-compact tab-heading split-heading">Услуги автомойки и детейлинга</h2>
+
+            <div class="mercury-tabs" role="tablist" aria-label="Направления филиала на Строителей">
+              <button type="button" class="mercury-tab is-active" role="tab" aria-selected="true" data-tab="wash">
+                <span class="mercury-tab-title"><span class="mercury-tab-dot"></span>Мойка кузова и комплекс</span>
+                <span class="mercury-tab-desc">Бесконтактная, двух- и трёхфазная мойка кузова, очистка арок, порогов, колёсных дисков и бережная сушка без разводов.</span>
+              </button>
+
+              <button type="button" class="mercury-tab" role="tab" aria-selected="false" data-tab="interior">
+                <span class="mercury-tab-title"><span class="mercury-tab-dot"></span>Химчистка и уход за салоном</span>
+                <span class="mercury-tab-desc">Полная и локальная химчистка сидений, дверных карт и ковролина, чистка труднодоступных мест торнадором и удаление запахов «сухим туманом».</span>
+              </button>
+
+              <button type="button" class="mercury-tab" role="tab" aria-selected="false" data-tab="polish">
+                <span class="mercury-tab-title"><span class="mercury-tab-dot"></span>Полировка кузова и фар</span>
+                <span class="mercury-tab-desc">Восстановительная и финишная полировка ЛКП для возвращения глубины цвета, а также полировка помутневших фар.</span>
+              </button>
+
+              <button type="button" class="mercury-tab" role="tab" aria-selected="false" data-tab="protect">
+                <span class="mercury-tab-title"><span class="mercury-tab-dot"></span>Защитные покрытия и антидождь</span>
+                <span class="mercury-tab-desc">Нанесение твёрдого воска, кварцевого покрытия, кондиционера кожи, удаление битума, водного камня и обработка стёкол «антидождь».</span>
+              </button>
+            </div>
+
+            <button type="button" class="tab-action-link" data-open-booking>
+              Забронировать бокс под ваш класс авто <span aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <div class="program-panel reveal" id="programPanel" aria-live="polite">
+            <div class="panel-nav">
+              <span class="panel-nav-item is-active" id="panelTabLabel">Мойка и комплекс</span>
+              <span class="panel-nav-item">Строителей, 28</span>
+              <span class="panel-nav-item">09:00–21:00</span>
+            </div>
+
+            <div class="panel-kpis">
+              <div>
+                <div class="panel-kpi-label" id="panelKpi1Label">Стоимость от</div>
+                <div class="panel-kpi-value" id="panelKpi1Val">600 ₽</div>
+              </div>
+              <div>
+                <div class="panel-kpi-label" id="panelKpi2Label">Мойка кузова</div>
+                <div class="panel-kpi-value panel-kpi-value--sm" id="panelKpi2Val">2–3 фазы</div>
+              </div>
+              <div>
+                <div class="panel-kpi-label" id="panelKpi3Label">Классы авто</div>
+                <div class="panel-kpi-value panel-kpi-value--sm" id="panelKpi3Val">От седана до SUV</div>
+              </div>
+            </div>
+
+            <div class="panel-list-head">
+              <span>Услуга</span>
+              <span>Ориентир цены</span>
+            </div>
+
+            <div class="panel-rows" id="panelRows">
+              <!-- Populated dynamically by app.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Studio Proof Highlights & Wide Editorial Testimonial (Dark #171721) -->
+    <section class="section-dark section-dark--tight" data-nav-theme="dark">
+      <div class="narrative">
+        <div class="highlights-strip reveal">
+          <span>пр-т Строителей, 28</span>
+          <span>Рейтинг 5.0 на Яндекс Картах</span>
+          <span>Оборудование и химия для детейлинга</span>
+          <span>Уборка торнадором</span>
+          <span>Комната ожидания с детским уголком</span>
+        </div>
+
+        <article class="portrait-testimonial reveal">
+          <img src="assets/featured-story.jpg" alt="Детейлинг и уход за премиальным салоном в Автобане на Строителей" class="portrait-testimonial-img" loading="lazy">
+          <div class="portrait-testimonial-veil" aria-hidden="true"></div>
+          <div class="portrait-testimonial-body">
+            <span class="portrait-tag">Опыт клиентов филиала на Строителей</span>
+            <div>
+              <p class="portrait-quote">«Приезжаем сюда регулярно на комплексную мойку и удаление битума. Ребята работают быстро и аккуратно, в салоне не остаётся пыли, администраторы приветливые, а пока ждёшь машину — есть удобный уголок даже с детьми».</p>
+              <div class="portrait-author">Отзывы автомобилистов Смоленска</div>
+              <div class="portrait-role">Яндекс Карты и 2ГИС · рейтинг 5.0 (более 100 оценок)</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 4: Pale Lavender Editorial Chapter — Ruled 2-Col Capability Grid -->
+    <section class="section-light" id="detailing" data-nav-theme="light">
+      <div class="narrative">
+        <div class="ruled-header reveal">
+          <h2 class="t-chapter split-heading">Ключевые направления филиала</h2>
+        </div>
+
+        <div class="capability-grid">
+          <article class="capability-card reveal">
+            <div class="capability-stage">
+              <img src="assets/card-1.jpg" alt="Специалист доводит кузов и дверные проёмы до блеска в боксе Автобани" loading="lazy">
+              <span class="stage-pill">2–3 фазы · от 600 ₽</span>
+            </div>
+            <h3 class="t-body-heading capability-title">Двух- и трёхфазная мойка кузова</h3>
+            <p class="t-body capability-copy">Безопасное удаление дорожных реагентов, тщательная мойка арок, порогов и колёсных дисков с бережной сушкой без царапин на лаке.</p>
+          </article>
+
+          <article class="capability-card reveal">
+            <div class="capability-stage">
+              <img src="assets/card-2.jpg" alt="Салон Mercedes-Benz AMG после комплексной уборки и химчистки в Автобане" loading="lazy">
+              <span class="stage-pill">Полная и локальная · от 500 ₽</span>
+            </div>
+            <h3 class="t-body-heading capability-title">Химчистка салона и чистка торнадором</h3>
+            <p class="t-body capability-copy">Глубокая очистка сидений, дверных карт, ворсовых ковриков и воздуховодов. Выводим пятна и убираем посторонние запахи «сухим туманом».</p>
+          </article>
+
+          <article class="capability-card reveal">
+            <div class="capability-stage">
+              <img src="assets/card-3.jpg" alt="Гидрофобный эффект и защитное покрытие кузова после обработки в Автобане" loading="lazy">
+              <span class="stage-pill">Воск / кварц · от 1 000 ₽</span>
+            </div>
+            <h3 class="t-body-heading capability-title">Защитные покрытия и антидождь</h3>
+            <p class="t-body capability-copy">Твёрдый воск и кварцевые составы усиливают блеск и облегчают последующие мойки, а «антидождь» улучшает обзор в непогоду.</p>
+          </article>
+
+          <article class="capability-card reveal">
+            <div class="capability-stage">
+              <img src="assets/card-4.jpg" alt="Очищенная центральная консоль и кожаная обивка сидений после детейлинг-ухода" loading="lazy">
+              <span class="stage-pill">Полировка и кожа · от 2 700 ₽</span>
+            </div>
+            <h3 class="t-body-heading capability-title">Полировка кузова, фар и уход за кожей</h3>
+            <p class="t-body capability-copy">Убираем мелкую сетку царапин и помутнение оптики, снимаем водный камень со стёкол и обрабатываем кожаные сиденья защитным кондиционером.</p>
+          </article>
+        </div>
+
+        <!-- Section 5A: Alternating 496x620 Portrait — Comfort & Vehicle Care -->
+        <div class="alternating-block">
+          <div class="portrait-stage reveal">
+            <img src="assets/highlight-portrait.jpg" alt="Чистый салон и приборная панель после ухода в автомойке Автобаня на Строителей" loading="lazy">
+          </div>
+
+          <div class="alternating-text reveal">
+            <h3 class="t-heading split-heading">Бережный подход для любого класса авто</h3>
+            <p class="t-body">Принимаем городские седаны, кроссоверы, крупные внедорожники, минивэны, а также мотоциклы. Подбираем составы под материал салона и состояние лакокрасочного покрытия.</p>
+
+            <ul class="arrow-points">
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Предварительная запись в бокс — без долгого ожидания в очереди</span></li>
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Комфортная зона ожидания с небольшим детским уголком</span></li>
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Мойка двигателя, пробивка радиатора и очистка дисков от налёта</span></li>
+            </ul>
+
+            <div class="alternating-cta">
+              <button type="button" class="btn btn--primary" data-open-booking data-service="Комплексная мойка (кузов и салон)">Забронировать бокс</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 5B: Alternating 496x620 — Mercury Luminous Conceptual Object -->
+        <div class="alternating-block">
+          <div class="alternating-text reveal">
+            <h3 class="t-heading split-heading">Запись в пару кликов по удобному каналу</h3>
+            <p class="t-body">Выберите нужную процедуру и класс автомобиля прямо на странице, а мы подтвердим свободное окно на пр-те Строителей, 28 через ВКонтакте, Telegram или по телефону.</p>
+
+            <ul class="arrow-points">
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Работаем ежедневно с 09:00 до 21:00 без выходных</span></li>
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Точный расчёт стоимости по классу авто и объёму работ</span></li>
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Оценка загрязнений на месте перед началом химчистки или полировки</span></li>
+            </ul>
+
+            <div class="alternating-cta">
+              <button type="button" class="btn btn--secondary-light" data-open-booking>Выбрать услугу <span aria-hidden="true">→</span></button>
+            </div>
+          </div>
+
+          <div class="luminous-stage reveal" aria-label="Схема трёхфазного ухода в Автобане">
+            <svg class="luminous-svg" viewBox="0 0 496 620" fill="none" aria-hidden="true">
+              <defs>
+                <radialGradient id="torGlow" cx="50%" cy="46%" r="48%">
+                  <stop offset="0%" stop-color="#8eb8ff" stop-opacity="0.22"/>
+                  <stop offset="55%" stop-color="#5266eb" stop-opacity="0.1"/>
+                  <stop offset="100%" stop-color="#171721" stop-opacity="0"/>
+                </radialGradient>
+                <filter id="softHalo" x="-20%" y="-20%" width="140%" height="140%">
+                  <feGaussianBlur stdDeviation="12"/>
+                </filter>
+              </defs>
+              <rect width="496" height="620" fill="url(#torGlow)"/>
+              <g filter="url(#softHalo)" opacity="0.55">
+                <ellipse cx="248" cy="285" rx="140" ry="185" stroke="#c3d2ff" stroke-width="2" transform="rotate(-18 248 285)"/>
+                <ellipse cx="248" cy="285" rx="115" ry="165" stroke="#ededf3" stroke-width="1.5" transform="rotate(24 248 285)"/>
+              </g>
+              <ellipse cx="248" cy="285" rx="140" ry="185" stroke="#ededf3" stroke-opacity="0.24" stroke-width="1" transform="rotate(-18 248 285)"/>
+              <ellipse cx="248" cy="285" rx="115" ry="165" stroke="#ededf3" stroke-opacity="0.32" stroke-width="1" transform="rotate(24 248 285)"/>
+              <ellipse cx="248" cy="285" rx="76" ry="118" stroke="#ededf3" stroke-opacity="0.2" stroke-width="1" transform="rotate(-4 248 285)"/>
+              <circle cx="248" cy="285" r="46" stroke="#ededf3" stroke-opacity="0.28" stroke-width="1"/>
+              <circle cx="152" cy="196" r="4" fill="#ededf3"/>
+              <circle cx="348" cy="242" r="5" fill="#9fb0ff"/>
+              <circle cx="248" cy="285" r="6" fill="#ededf3"/>
+            </svg>
+
+            <div class="luminous-top">
+              <span>Стандарт «Автобаня»</span>
+              <span>Строителей, 28</span>
+            </div>
+
+            <div class="luminous-pills">
+              <span class="luminous-chip">01 · Первичная сбивка и деликатная ручная фаза</span>
+              <span class="luminous-chip">02 · Очистка дисков, арок и уборка салона торнадором</span>
+              <span class="luminous-chip">03 · Турбосушка, воск, кварц или антидождь на стёкла</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 6: Centered Customer Quote Pause (no card chrome) -->
+        <div class="quote-pause reveal">
+          <blockquote class="t-quote">«Регулярно заезжаем в „Автобаню“ на Строителей: чистый бокс, внимательное отношение к деталям, отлично отмывают битум и реагенты, а после уборки в салоне приятно находиться».</blockquote>
+          <div class="quote-pause-author">Постоянные клиенты филиала</div>
+          <div class="quote-pause-role">По оценкам на Яндекс Картах и 2ГИС · Смоленск</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Unified White Pricing Comparison Panel (Pale #f7f6fd) -->
+    <section class="section-light section-light--compact" id="pricing" data-nav-theme="light">
+      <div class="narrative">
+        <div class="centered-copy pricing-intro reveal">
+          <h2 class="t-heading-lg split-heading">Прайс-лист на мойку и детейлинг</h2>
+          <p class="t-body">Выберите категорию и нажмите на любую услугу, чтобы забронировать бокс под класс вашего автомобиля.</p>
+        </div>
+
+        <div class="pricing-shell reveal">
+          <div class="pricing-controls">
+            <div class="pricing-filter-pills" role="tablist" aria-label="Категории прайса">
+              <button type="button" class="filter-pill is-active" role="tab" aria-selected="true" data-filter="all">Все услуги</button>
+              <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="wash">Мойка</button>
+              <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="interior">Химчистка</button>
+              <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="polish">Полировка</button>
+              <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="protect">Защита и уход</button>
+            </div>
+            <span class="pricing-note">Итоговая цена зависит от класса авто и состояния кузова/салона</span>
+          </div>
+
+          <!-- Top 3 Highlighted Signature Offers -->
+          <div class="pricing-trio">
+            <article class="plan-col">
+              <div>
+                <h3 class="t-heading plan-name plan-name--accent">Комплексная мойка</h3>
+                <div class="t-quote plan-price">от 1 250 ₽</div>
+                <p class="plan-desc">Полноценный регулярный уход: кузов, коврики, уборка салона и чистота стёкол.</p>
+                <ul class="plan-features">
+                  <li>• Двух- или трёхфазная мойка кузова и арок</li>
+                  <li>• Мойка ковриков, пылесос и влажная уборка</li>
+                  <li>• Для легковых авто, кроссоверов и SUV</li>
+                </ul>
+              </div>
+              <button type="button" class="btn btn--primary btn--full" data-open-booking data-service="Комплексная мойка (кузов и салон)">Записаться на мойку</button>
+            </article>
+
+            <article class="plan-col">
+              <div>
+                <h3 class="t-heading plan-name">Химчистка салона</h3>
+                <div class="t-quote plan-price">от 16 000 ₽</div>
+                <p class="plan-desc">Глубокая полная или локальная чистка сидений, пластика, дверных карт и пола.</p>
+                <ul class="plan-features">
+                  <li>• Полная химчистка салона — от 16 000 ₽</li>
+                  <li>• Локальная чистка сидений — от 1 750 ₽</li>
+                  <li>• Обработка «сухим туманом» — от 1 000 ₽</li>
+                </ul>
+              </div>
+              <button type="button" class="btn btn--secondary-light btn--full" data-open-booking data-service="Полная химчистка салона">Выбрать услугу</button>
+            </article>
+
+            <article class="plan-col">
+              <div>
+                <h3 class="t-heading plan-name">Полировка и защита</h3>
+                <div class="t-quote plan-price">от 19 500 ₽</div>
+                <p class="plan-desc">Восстановление блеска ЛКП, полировка фар и нанесение гидрофобной защиты.</p>
+                <ul class="plan-features">
+                  <li>• Восстановительная полировка — от 19 500 ₽</li>
+                  <li>• Полировка фар — от 2 700 ₽</li>
+                  <li>• Кварц, твёрдый воск и «антидождь» — от 1 000 ₽</li>
+                </ul>
+              </div>
+              <button type="button" class="btn btn--secondary-light btn--full" data-open-booking data-service="Полировка кузова">Забронировать бокс</button>
+            </article>
+          </div>
+
+          <!-- Complete Interactive Ruled Price Catalog -->
+          <div class="price-catalog" id="priceCatalog">
+            <div class="catalog-row" data-category="wash" data-service="Двухфазная мойка кузова" data-price="от 600 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Двухфазная мойка кузова и ковриков</div>
+                <div class="catalog-meta">Бесконтактная фаза + деликатная ручная мойка, арки, пороги и сушка</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 600 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="wash" data-service="Комплексная мойка (кузов и салон)" data-price="от 1 250 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Комплексная мойка автомобиля</div>
+                <div class="catalog-meta">Кузов, арки, диски, коврики, пылесос салона, влажная уборка пластика и стёкла</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 1 250 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="wash" data-service="Мойка двигателя и радиатора" data-price="от 1 350 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Мойка двигателя и пробивка радиатора</div>
+                <div class="catalog-meta">Очистка подкапотного пространства безопасными диэлектрическими составами</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 1 350 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="wash" data-service="Удаление битума и колодочной пыли" data-price="от 250 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Удаление битума, насекомых и колодочной пыли</div>
+                <div class="catalog-meta">Удаление битумных пятен — от 250 ₽ · очистка колёсных дисков — от 300 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 250 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="interior" data-service="Полная химчистка салона" data-price="от 16 000 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Полная химчистка салона автомобиля</div>
+                <div class="catalog-meta">Сиденья, потолок, пол, багажник, дверные карты, консоль и ремни безопасности</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 16 000 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="interior" data-service="Локальная химчистка (сиденье / карта)" data-price="от 500 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Локальная химчистка элементов салона</div>
+                <div class="catalog-meta">Дверная карта — от 500 ₽ · переднее/заднее сиденье — от 1 750–3 500 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 500 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="interior" data-service="Уборка салона пылесосом и торнадором" data-price="от 650 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Уборка салона пылесосом и чистка торнадором</div>
+                <div class="catalog-meta">Глубокая выдувка ворсовых ковриков, стыков и труднодоступных ниш</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 650 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="interior" data-service="Обработка «сухой туман»" data-price="от 1 000 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Устранение запахов «сухим туманом»</div>
+                <div class="catalog-meta">Нейтрализация запахов табака, влаги и животных во всём объёме салона</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 1 000 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="polish" data-service="Полировка кузова" data-price="от 19 500 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Полировка кузова (восстановительная / комплексная)</div>
+                <div class="catalog-meta">Удаление рисок, паутинки и окислов, возвращение зеркального глянца ЛКП</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 19 500 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="polish" data-service="Полировка фар" data-price="от 2 700 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Полировка передней и задней оптики</div>
+                <div class="catalog-meta">Восстановление прозрачности фар и улучшение светопропускания</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 2 700 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="protect" data-service="Защитное покрытие (твёрдый воск / кварц)" data-price="от 1 000 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Защитные покрытия: твёрдый воск, кварц и кондиционер кожи</div>
+                <div class="catalog-meta">Гидрофобный барьер от грязи и реагентов для кузова и питание кожаного салона</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 1 000 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="protect" data-service="Обработка стёкол «антидождь»" data-price="от 1 000 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Обработка стёкол «антидождь» и снятие водного камня</div>
+                <div class="catalog-meta">Чистое стекло без известковых разводов и уверенный обзор в дождь</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 1 000 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Dark Quantified Assurance Strip (#171721) -->
+    <section class="section-dark" data-nav-theme="dark">
+      <div class="narrative">
+        <div class="centered-copy reveal">
+          <h2 class="t-heading-lg split-heading">Филиал на Строителей в фактах</h2>
+        </div>
+
+        <div class="proof-strip">
+          <div class="proof-cell reveal">
+            <div class="t-stat">5.0</div>
+            <div class="proof-label">рейтинг на Яндекс Картах</div>
+          </div>
+          <div class="proof-cell reveal">
+            <div class="t-stat">09–21</div>
+            <div class="proof-label">работаем ежедневно</div>
+          </div>
+          <div class="proof-cell reveal">
+            <div class="t-stat">3 фазы</div>
+            <div class="proof-label">бережной мойки кузова</div>
+          </div>
+          <div class="proof-cell reveal">
+            <div class="t-stat">№ 28</div>
+            <div class="proof-label">пр-т Строителей, Смоленск</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 9: FAQ Objection Handling (Pale #f7f6fd) -->
+    <section class="section-light section-light--compact" id="faq" data-nav-theme="light">
+      <div class="narrative">
+        <div class="centered-copy reveal">
+          <h2 class="t-heading-lg split-heading">Частые вопросы перед визитом</h2>
+        </div>
+
+        <div class="faq-wrap reveal">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-btn t-body-heading" aria-expanded="true">
+              <span>Нужно ли записываться заранее на мойку, химчистку или полировку?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer t-body">
+              Рекомендуем бронировать бокс заранее — особенно в вечернее время и выходные, а также на химчистку и полировку. Уточнить загрузку можно по телефону +7 (910) 785-33-67, в Telegram или ВКонтакте.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn t-body-heading" aria-expanded="false">
+              <span>От чего зависит итоговая стоимость мойки и химчистки?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer t-body">
+              Цена рассчитывается по классу автомобиля (легковой седан/хэтчбек, кроссовер или крупный внедорожник/минивэн) и фактической степени загрязнения салона или состояния лакокрасочного покрытия.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn t-body-heading" aria-expanded="false">
+              <span>Есть ли где подождать автомобиль во время мойки?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer t-body">
+              Да, в филиале на пр-те Строителей, 28 предусмотрена зона ожидания, а для посетителей с детьми оборудован небольшой детский уголок.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn t-body-heading" aria-expanded="false">
+              <span>Убираете ли вы сложные загрязнения: битум, водный камень и запахи?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer t-body">
+              Да. Снимаем битумные пятна, следы насекомых и колодочную пыль с дисков, очищаем водный камень со стёкол, а стойкие запахи в салоне устраняем обработкой «сухим туманом».
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 10: Closing Invitation & Two Dark Choice Cards (#171721) -->
+    <section class="closing-section" data-nav-theme="dark">
+      <div class="narrative">
+        <div class="centered-copy reveal">
+          <h2 class="t-heading-lg split-heading">Забронируйте бокс на Строителей, 28</h2>
+          <div class="closing-actions">
+            <button type="button" class="btn btn--primary" data-open-booking>Записаться на мойку</button>
+            <a href="https://vk.me/avtobanyasmolensk" target="_blank" rel="noopener noreferrer" class="btn btn--secondary-dark">Написать ВКонтакте →</a>
+          </div>
+        </div>
+
+        <div class="closing-cards">
+          <article class="dark-card reveal">
+            <div>
+              <h3 class="t-heading">Запись на мойку и комплекс</h3>
+              <p class="t-body">Подберём свободный бокс с 09:00 до 21:00 на пр-те Строителей, 28 под ваш класс автомобиля — от седана до минивэна.</p>
+            </div>
+            <div>
+              <button type="button" class="btn btn--secondary-dark" data-open-booking data-service="Комплексная мойка (кузов и салон)">Забронировать бокс →</button>
+            </div>
+          </article>
+
+          <article class="dark-card reveal">
+            <div>
+              <h3 class="t-heading">Химчистка, полировка и защита</h3>
+              <p class="t-body">Согласуем удобный день для полной или локальной химчистки салона, полировки кузова, фар и нанесения воска или кварца.</p>
+            </div>
+            <div>
+              <button type="button" class="btn btn--secondary-dark" data-open-booking data-service="Полная химчистка салона">Выбрать услугу →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Continuous Dark 4-Column Directory Footer -->
+  <footer class="site-footer" data-nav-theme="dark">
+    <div class="narrative">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-col-title">Автомойка</div>
+          <ul class="footer-list">
+            <li><a href="#pricing" class="footer-link" data-jump-filter="wash">Двухфазная мойка</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="wash">Комплексная мойка</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="wash">Мойка двигателя</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="wash">Удаление битума и налёта</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Детейлинг</div>
+          <ul class="footer-list">
+            <li><a href="#pricing" class="footer-link" data-jump-filter="interior">Химчистка салона</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="polish">Полировка кузова и фар</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="protect">Воск и кварцевая защита</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="protect">Антидождь на стёкла</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Филиал</div>
+          <ul class="footer-list">
+            <li><a href="#services" class="footer-link">Направления</a></li>
+            <li><a href="#detailing" class="footer-link">О подходе</a></li>
+            <li><a href="#faq" class="footer-link">Частые вопросы</a></li>
+            <li><a href="https://vk.com/avtobanyasmolensk" target="_blank" rel="noopener noreferrer" class="footer-link">Группа ВКонтакте</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Контакты</div>
+          <ul class="footer-list">
+            <li><a href="tel:+79107853367" class="footer-link">+7 (910) 785-33-67</a></li>
+            <li><a href="https://vk.me/avtobanyasmolensk" target="_blank" rel="noopener noreferrer" class="footer-link">Написать ВКонтакте</a></li>
+            <li><a href="https://t.me/avtobania67" target="_blank" rel="noopener noreferrer" class="footer-link">Telegram</a></li>
+            <li><a href="#pricing" class="footer-link">пр-т Строителей, 28</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-disclosure">
+        <div>© Автобаня (филиал на Строителей), 2026</div>
+        <div>
+          Автомойка и детейлинг «Автобаня» в Смоленске. Адрес филиала: г. Смоленск, пр-т Строителей, 28. Работаем ежедневно с 09:00 до 21:00. Указанные цены носят ориентировочный характер и уточняются с учётом класса автомобиля и объёма работ.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Booking Modal -->
+  <div class="modal-backdrop" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <div class="modal-sub">Автобаня · г. Смоленск, пр-т Строителей, 28</div>
+          <h2 class="t-heading" id="bookingModalTitle">Запись на мойку и детейлинг</h2>
+        </div>
+        <button type="button" class="modal-close" id="bookingModalClose" aria-label="Закрыть окно">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div>
+          <label for="bookingService" class="field-label">Услуга автомойки или детейлинга</label>
+          <select id="bookingService" class="field-control">
+            <option value="Комплексная мойка (кузов и салон)" data-price="от 1 250 ₽">Комплексная мойка (кузов и салон) — от 1 250 ₽</option>
+            <option value="Двухфазная мойка кузова" data-price="от 600 ₽">Двухфазная мойка кузова — от 600 ₽</option>
+            <option value="Мойка двигателя и радиатора" data-price="от 1 350 ₽">Мойка двигателя и радиатора — от 1 350 ₽</option>
+            <option value="Удаление битума и колодочной пыли" data-price="от 250 ₽">Удаление битума и колодочной пыли — от 250 ₽</option>
+            <option value="Полная химчистка салона" data-price="от 16 000 ₽">Полная химчистка салона — от 16 000 ₽</option>
+            <option value="Локальная химчистка (сиденье / карта)" data-price="от 500 ₽">Локальная химчистка (сиденье / карта) — от 500 ₽</option>
+            <option value="Уборка салона пылесосом и торнадором" data-price="от 650 ₽">Уборка салона пылесосом и торнадором — от 650 ₽</option>
+            <option value="Обработка «сухой туман»" data-price="от 1 000 ₽">Обработка «сухой туман» — от 1 000 ₽</option>
+            <option value="Полировка кузова" data-price="от 19 500 ₽">Полировка кузова — от 19 500 ₽</option>
+            <option value="Полировка фар" data-price="от 2 700 ₽">Полировка фар — от 2 700 ₽</option>
+            <option value="Защитное покрытие (твёрдый воск / кварц)" data-price="от 1 000 ₽">Защитное покрытие (твёрдый воск / кварц) — от 1 000 ₽</option>
+            <option value="Обработка стёкол «антидождь»" data-price="от 1 000 ₽">Обработка стёкол «антидождь» — от 1 000 ₽</option>
+          </select>
+        </div>
+
+        <div>
+          <span class="field-label">Класс автомобиля</span>
+          <div class="format-pills" role="radiogroup" aria-label="Класс автомобиля">
+            <button type="button" class="format-pill is-active" data-format-opt="Легковой авто">Легковой авто</button>
+            <button type="button" class="format-pill" data-format-opt="Кроссовер / SUV">Кроссовер / SUV</button>
+            <button type="button" class="format-pill" data-format-opt="Внедорожник / минивэн">Внедорожник / минивэн</button>
+          </div>
+        </div>
+
+        <div class="modal-summary" id="modalSummary">
+          <strong id="summaryTitle">Комплексная мойка (кузов и салон)</strong>
+          <span id="summaryDetails">Легковой авто · от 1 250 ₽ · Ежедневно 09:00–21:00</span>
+        </div>
+
+        <div class="modal-actions">
+          <a href="https://vk.me/avtobanyasmolensk" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--full">
+            Записаться через ВКонтакте
+          </a>
+          <a href="https://t.me/avtobania67" target="_blank" rel="noopener noreferrer" class="btn btn--secondary-dark btn--full">
+            Написать в Telegram
+          </a>
+          <a href="tel:+79107853367" class="btn btn--secondary-dark btn--full">
+            Позвонить +7 (910) 785-33-67
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
